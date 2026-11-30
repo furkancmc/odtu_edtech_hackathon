@@ -2,7 +2,7 @@
 
 Hukuk öğrencileri için bir **müvekkil görüşmesi simülasyonu**. Yapay zekâ bir müvekkili canlandırır, öğrenci doğru soruları sorarak olguları ortaya çıkarır, 4857 sayılı İş Kanunu'nda ve emsal kararlarda araştırma yapar, hukuki çözümünü yazar. Çözüm, gerçek mahkeme kararıyla karşılaştırılarak değerlendirilir.
 
-ODTÜ EdTech Hackathon projesi.
+> ⏱️ **ODTÜ EdTech Hackathon projesi olarak 24 saatte geliştirildi.**
 
 ![Avukat Masası](docs/gorseller/01-avukat-masasi.png)
 
