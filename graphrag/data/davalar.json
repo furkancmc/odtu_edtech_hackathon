@@ -1,0 +1,973 @@
+[
+ {
+  "id": "D1",
+  "no": 1,
+  "dava_turu": "İşe İade",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "4857 md. 18/1",
+   "4857 md. 19/1",
+   "4857 md. 19/2",
+   "4857 md. 20/2"
+  ],
+  "ozet": "Davacı işçi, 30'dan fazla işçi çalıştıran işyerinde 6 aydan uzun kıdemle çalışırken, genel ifadeli bir fesih yazısıyla \"performans yetersizliği\" gerekçesiyle işten çıkarılmış, savunması alınmamış ve dosyada performans değerlendirmesi veya somut veri bulunmamıştır. Mahkeme, fesih sebebinin açık ve kesin gösterilmediğini, savunma alınmaması nedeniyle usule uyulmadığını ve feshin geçerli sebebini ispat yükü altındaki davalı işverenin bunu kanıtlayamadığını belirtmiştir. Feshin geçersizliğine ve işe iadeye karar verilmiştir.",
+  "tarih": "2024-03-14",
+  "dosya_no": "2024/...",
+  "karar_no": "2024/...",
+  "dava_konusu": "Feshin Geçersizliği ve İşe İade",
+  "ilk_derece": "... İŞ MAHKEMESİ",
+  "karar_tarihi": "14/03/2024",
+  "daire": "HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5902
+ },
+ {
+  "id": "D2",
+  "no": 2,
+  "dava_turu": "İşe İade",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "4857 md. 18/3-a",
+   "6356 md. 25"
+  ],
+  "ozet": "Davacı işçi sendikaya üye olduktan kısa süre sonra, davalı işveren tarafından disiplin gerekçesi öne sürülerek işten çıkarılmıştır. Sendika üyelik kaydı ile işyerindeki iş arkadaşlarının tanık beyanları, üyeliğin işverence öğrenilmesi ile fesih arasındaki yakın zaman ilişkisini ortaya koymuş ve sendikal nedenin ispatlandığı kabul edilmiştir. Mahkeme, sendika üyeliğinin geçerli sebep olamayacağı gerekçesiyle feshin geçersizliğine ve işe iadeye karar vermiştir.",
+  "tarih": "2023-06-22",
+  "dosya_no": "2023/1876",
+  "karar_no": "2023/1543",
+  "dava_konusu": "Sendikal Nedenle Feshin Geçersizliği ve İşe İade",
+  "ilk_derece": "İSTANBUL ANADOLU 8. İŞ MAHKEMESİ",
+  "karar_tarihi": "22/06/2023",
+  "daire": "31. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5657
+ },
+ {
+  "id": "D3",
+  "no": 3,
+  "dava_turu": "İşe İade",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "4857 md. 20",
+   "7036 md. 3"
+  ],
+  "ozet": "Davacı işçiye yazılı fesih bildirimi tebliğ edilmiş, ancak işçi tebliğden itibaren 1 aylık hak düşürücü süre içinde zorunlu arabuluculuğa başvurmamış, süreyi geçirdikten sonra dava açmıştır. Mahkeme, arabuluculuğun dava şartı olduğunu ve sürenin kaçırılmasının işe iade talebinin esasına girilmesini engellediğini belirtmiştir. Dava, usulden reddedilmiştir.",
+  "tarih": "2025-02-18",
+  "dosya_no": "2024/2876",
+  "karar_no": "2025/412",
+  "dava_konusu": "İşe İade Davası",
+  "ilk_derece": "İSTANBUL 12. İŞ MAHKEMESİ",
+  "karar_tarihi": "18/02/2025",
+  "daire": "28. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5830
+ },
+ {
+  "id": "D4",
+  "no": 4,
+  "dava_turu": "İşe İade",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "4857 md. 21/5",
+   "4857 md. 41"
+  ],
+  "ozet": "Davacı işçinin feshi geçersiz bulunmuş, işe iade kararı verilirken fesih sırasında ödenen kıdem tazminatının, işçinin işe başlatılması halinde mahsup edileceği belirtilmiştir. Davacının fazla mesai alacağı iddiası ise işe iade davasının konusu olmadığından, ayrı bir alacak davasında ileri sürülmesi gerektiği vurgulanmıştır. Fesih geçersiz sayılarak işe iadeye karar verilmiştir.",
+  "tarih": "2026-01-29",
+  "dosya_no": "2025/2876",
+  "karar_no": "2026/198",
+  "dava_konusu": "İşe İade (Feshin Geçersizliği ve İşe İade İstemi)",
+  "ilk_derece": "İSTANBUL ANADOLU 5. İŞ MAHKEMESİ",
+  "karar_tarihi": "29/01/2026",
+  "daire": "7. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 6479
+ },
+ {
+  "id": "D5",
+  "no": 5,
+  "dava_turu": "Tahliye (İhtiyaç Nedeniyle)",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 350"
+  ],
+  "ozet": "Davacı kiraya veren, kendisinin ve ailesinin konut ihtiyacının gerçek ve samimi olduğunu belgeler ve tanık beyanlarıyla ortaya koymuştur. Mahkeme, ihtiyacın zorunlu ve dürüstlük kurallarına uygun olduğunu kabul etmiştir. Kiralananın tahliyesine karar verilmiştir.",
+  "tarih": "2024-02-07",
+  "dosya_no": "2023/2450",
+  "karar_no": "2024/310",
+  "dava_konusu": "İhtiyaç Nedeniyle Tahliye",
+  "ilk_derece": "İSTANBUL ... SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "07/02/2024",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5269
+ },
+ {
+  "id": "D6",
+  "no": 6,
+  "dava_turu": "Tahliye (İhtiyaç Nedeniyle)",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TBK md. 350"
+  ],
+  "ozet": "Davacı kiraya veren konut ihtiyacını ileri sürmüş, ancak aynı apartmanda boş ve kullanıma elverişli başka bir dairesinin bulunduğu tespit edilmiştir. Mahkeme, ihtiyacın samimi ve gerçek olmadığı sonucuna varmıştır. Tahliye davası reddedilmiştir.",
+  "tarih": "2023-09-19",
+  "dosya_no": "2023/2854",
+  "karar_no": "2023/1987",
+  "dava_konusu": "İhtiyaç Nedeniyle Tahliye",
+  "ilk_derece": "İSTANBUL 7. SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "19/09/2023",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5183
+ },
+ {
+  "id": "D7",
+  "no": 7,
+  "dava_turu": "Kira Bedelinin Tespiti",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 344"
+  ],
+  "ozet": "Davacı kiraya veren, kira süresi uzayan konutun bedelinin emsal kiralar karşısında düşük kaldığını ileri sürmüştür. Bilirkişi raporu, bölgedeki emsal kira bedellerini ve konutun durumunu esas alarak güncel bedeli belirlemiştir. Mahkeme, kira bedelinin rapordaki tutarda yeniden belirlenmesine karar vermiştir.",
+  "tarih": "2025-04-11",
+  "dosya_no": "2025/1234",
+  "karar_no": "2025/987",
+  "dava_konusu": "Kira Bedelinin Tespiti",
+  "ilk_derece": "İSTANBUL 5. SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "11/04/2025",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4992
+ },
+ {
+  "id": "D8",
+  "no": 8,
+  "dava_turu": "Kira Alacağı ve Tahliye",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 315"
+  ],
+  "ozet": "Davalı kiracı, kira bedellerini ödemediği için kendisine yazılı ihtarla süre verilmiş, süre içinde ödeme yapılmamıştır. Mahkeme, kiracının temerrüde düştüğünü ve sözleşmenin usulüne uygun feshedildiğini tespit etmiştir. Birikmiş kira alacağının tahsiline ve tahliyeye karar verilmiştir.",
+  "tarih": "2022-11-03",
+  "dosya_no": "2022/1234",
+  "karar_no": "2022/5678",
+  "dava_konusu": "Kira Alacağı ve Tahliye",
+  "ilk_derece": "İSTANBUL 5. SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "03/11/2022",
+  "daire": "10. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4202
+ },
+ {
+  "id": "D9",
+  "no": 9,
+  "dava_turu": "Tapu İptali ve Tescil",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 19",
+   "TMK md. 705"
+  ],
+  "ozet": "Davacı mirasçı, murisin taşınmazı bir mirasçısına satış göstererek devrettiğini ancak bedelin hiç ödenmediğini ve gerçek amacın bağışlama olduğunu ileri sürmüştür. Tanık beyanları ve banka kayıtları, tapudaki satış işleminin gerçek iradeyi yansıtmadığını göstermiştir. Tapu kaydının iptaline ve miras payı oranında tesciline karar verilmiştir.",
+  "tarih": "2023-05-25",
+  "dosya_no": "2023/1250",
+  "karar_no": "2023/987",
+  "dava_konusu": "Tapu İptali ve Tescil (Muris Muvazaası)",
+  "ilk_derece": "ANKARA 7. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "25/05/2023",
+  "daire": "1. HUKUK DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 5607
+ },
+ {
+  "id": "D10",
+  "no": 10,
+  "dava_turu": "Tapu İptali ve Tescil",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TMK md. 1023"
+  ],
+  "ozet": "Davacı, taşınmazın sahte vekâletnameyle devredildiğini ileri sürerek tapu iptali istemiştir. Ancak taşınmazı sonradan satın alan üçüncü kişinin iyiniyetli olduğu ve tapuya güvenerek edindiği anlaşılmıştır. Mahkeme, iyiniyetli kazanımın korunması gerektiğinden davayı reddetmiştir.",
+  "tarih": "2024-10-02",
+  "dosya_no": "2024/1512",
+  "karar_no": "2024/1893",
+  "dava_konusu": "Tapu İptali ve Tescil (Sahte Vekâletname Nedenine Dayalı)",
+  "ilk_derece": "İSTANBUL 12. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "02/10/2024",
+  "daire": "4. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 9383
+ },
+ {
+  "id": "D11",
+  "no": 11,
+  "dava_turu": "Ortaklığın Giderilmesi",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 698"
+  ],
+  "ozet": "Davacı paydaş, paylı mülkiyete konu taşınmazın ortak kullanımında anlaşma sağlanamadığını belirterek ortaklığın giderilmesini istemiştir. Taşınmaz aynen bölünmeye elverişli olmadığından satış yoluyla giderilmesi uygun görülmüştür. Mahkeme, ortaklığın satış suretiyle giderilmesine karar vermiştir.",
+  "tarih": "2025-07-16",
+  "dosya_no": "2025/1500",
+  "karar_no": "2025/2000",
+  "dava_konusu": "Ortaklığın Giderilmesi",
+  "ilk_derece": "... ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "16/07/2025",
+  "daire": "1. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4339
+ },
+ {
+  "id": "D12",
+  "no": 12,
+  "dava_turu": "Elatmanın Önlenmesi",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 683"
+  ],
+  "ozet": "Davacı malik, komşu parselin sınırını aşan bir duvar yapıldığını ve taşınmazının bir kısmının işgal edildiğini ileri sürmüştür. Keşif ve bilirkişi incelemesi, duvarın davacının parseline taştığını ortaya koymuştur. Mahkeme, elatmanın önlenmesine ve duvarın yıkılmasına karar vermiştir.",
+  "tarih": "2022-06-14",
+  "dosya_no": "2022/1234",
+  "karar_no": "2022/5678",
+  "dava_konusu": "Elatmanın Önlenmesi ve Duvarın Yıkılması",
+  "ilk_derece": ".... ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "14/06/2022",
+  "daire": "HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4030
+ },
+ {
+  "id": "D13",
+  "no": 13,
+  "dava_turu": "Kat Mülkiyeti Aidat Alacağı",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "KMK md. 20",
+   "KMK md. 22"
+  ],
+  "ozet": "Davacı site yönetimi, davalı kat malikinin birkaç yıllık aidat borcunu ödemediğini ileri sürmüştür. Yönetim planı ve karar defteri, aidat tutarlarını ve davalının ödeme yükümlülüğünü doğrulamıştır. Aidat alacağı ve gecikme tazminatı davalıdan tahsil edilmiştir.",
+  "tarih": "2023-12-06",
+  "dosya_no": "2023/3456",
+  "karar_no": "2023/2789",
+  "dava_konusu": "Kat Mülkiyeti Aidat Alacağı",
+  "ilk_derece": "ANKARA 9. SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "06/12/2023",
+  "daire": "20. HUKUK DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 5468
+ },
+ {
+  "id": "D14",
+  "no": 14,
+  "dava_turu": "Kat Malikleri Kurulu Kararının İptali",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "KMK md. 33"
+  ],
+  "ozet": "Davacı kat maliki, toplantıda alınan kararın iptalini istemiştir. Ancak karar, yasal çoğunlukla alınmış ve toplantı çağrısı usulüne uygun yapılmıştır. Mahkeme, iptal sebebi bulunmadığından davayı reddetmiştir.",
+  "tarih": "2024-08-22",
+  "dosya_no": "2024/2450",
+  "karar_no": "2024/1875",
+  "dava_konusu": "Kat Malikleri Kurulu Kararının İptali",
+  "ilk_derece": "İSTANBUL 5. SULH HUKUK MAHKEMESİ",
+  "karar_tarihi": "22/08/2024",
+  "daire": "40. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4522
+ },
+ {
+  "id": "D15",
+  "no": 15,
+  "dava_turu": "Boşanma",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 166/1"
+  ],
+  "ozet": "Davacı eş, davalının sürekli hakaret ve şiddet içeren davranışları nedeniyle evlilik birliğinin temelinden sarsıldığını ileri sürmüştür. Tanık beyanları ve doktor raporları ortak hayatın çekilmez hale geldiğini göstermiştir. Mahkeme, tarafların boşanmalarına karar vermiştir.",
+  "tarih": "2022-09-28",
+  "dosya_no": "2022/1234",
+  "karar_no": "2022/5678",
+  "dava_konusu": "Evlilik Birliğinin Temelinden Sarsılması Nedeniyle Boşanma (TMK 166/1)",
+  "ilk_derece": "İSTANBUL 3. AİLE MAHKEMESİ",
+  "karar_tarihi": "28/09/2022",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4768
+ },
+ {
+  "id": "D16",
+  "no": 16,
+  "dava_turu": "Boşanma",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TMK md. 166/1",
+   "TMK md. 166/3"
+  ],
+  "ozet": "Davacı eş boşanma talep etmiş, ancak ileri sürdüğü olaylar tanık beyanları ve belgelerle ispatlanamamıştır. Mahkeme, ortak hayatın sürdürülemez hale geldiğine dair yeterli delil bulunmadığı gerekçesiyle davayı reddetmiştir.",
+  "tarih": "2023-03-30",
+  "dosya_no": "2023/475",
+  "karar_no": "2023/610",
+  "dava_konusu": "Evlilik Birliğinin Temelinden Sarsılması Hukuki Sebebine Dayalı Boşanma (TMK md. 166/1)",
+  "ilk_derece": "İSTANBUL 5. AİLE MAHKEMESİ",
+  "karar_tarihi": "30/03/2023",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 8078
+ },
+ {
+  "id": "D17",
+  "no": 17,
+  "dava_turu": "Yoksulluk Nafakası",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 175"
+  ],
+  "ozet": "Boşanma sonucunda yoksulluğa düşecek olan ve boşanmada kusuru ağır olmayan eş, yoksulluk nafakası talep etmiştir. Mahkeme, tarafların gelir durumunu ve ihtiyaçlarını değerlendirmiştir. Davalı eşin aylık yoksulluk nafakası ödemesine karar verilmiştir.",
+  "tarih": "2025-01-23",
+  "dosya_no": "2024/1850",
+  "karar_no": "2025/210",
+  "dava_konusu": "Yoksulluk Nafakası",
+  "ilk_derece": "İSTANBUL ... AİLE MAHKEMESİ",
+  "karar_tarihi": "23/01/2025",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4137
+ },
+ {
+  "id": "D18",
+  "no": 18,
+  "dava_turu": "Velayet",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 336"
+  ],
+  "ozet": "Davacı ebeveyn, ortak çocuğun velayetinin kendisine verilmesini istemiştir. Uzman raporu, çocuğun bakım ve eğitim ihtiyacının davacıda daha iyi karşılanacağını ortaya koymuştur. Mahkeme, çocuğun üstün yararını gözeterek velayetin davacıya verilmesine karar vermiştir.",
+  "tarih": "2024-05-09",
+  "dosya_no": "2024/1234",
+  "karar_no": "2024/987",
+  "dava_konusu": "Velayet",
+  "ilk_derece": "ANKARA 3. AİLE MAHKEMESİ",
+  "karar_tarihi": "09/05/2024",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 5847
+ },
+ {
+  "id": "D19",
+  "no": 19,
+  "dava_turu": "Nafakanın Kaldırılması",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TMK md. 176"
+  ],
+  "ozet": "Davacı nafaka yükümlüsü, nafaka alacaklısının gelirinin arttığını ileri sürerek nafakanın kaldırılmasını istemiştir. Ancak alacaklının gelir durumunda köklü bir değişiklik olmadığı ve yoksulluğun sürdüğü anlaşılmıştır. Nafakanın kaldırılması talebi reddedilmiştir.",
+  "tarih": "2026-02-12",
+  "dosya_no": "2026/1876",
+  "karar_no": "2026/542",
+  "dava_konusu": "Nafakanın Kaldırılması Talebi",
+  "ilk_derece": "İSTANBUL 3. AİLE MAHKEMESİ",
+  "karar_tarihi": "12/02/2026",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4548
+ },
+ {
+  "id": "D20",
+  "no": 20,
+  "dava_turu": "Tenkis",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 506",
+   "TMK md. 560"
+  ],
+  "ozet": "Davacı saklı paylı mirasçı, murisin sağlığında yaptığı bağışlamaların saklı payını zedelediğini ileri sürmüştür. Bilirkişi, terekenin ve bağışlamaların değerini hesaplayarak saklı pay ihlalini belirlemiştir. Mahkeme, tasarrufların saklı payı aşan kısmının tenkisine karar vermiştir.",
+  "tarih": "2025-03-20",
+  "dosya_no": "2025/1234",
+  "karar_no": "2025/567",
+  "dava_konusu": "Saklı Payın İhlali Nedeniyle Tenkis",
+  "ilk_derece": "İSTANBUL 4. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "20/03/2025",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5691
+ },
+ {
+  "id": "D21",
+  "no": 21,
+  "dava_turu": "Mirasçılıktan Çıkarmanın İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TMK md. 510"
+  ],
+  "ozet": "Davacı mirasçı, murisin vasiyetnamesindeki mirasçılıktan çıkarma sebebinin gerçek olmadığını ileri sürmüştür. Davalılar iddia ettikleri sebebi ispatlayamamıştır. Mahkeme, mirasçılıktan çıkarma işleminin iptaline karar vermiştir.",
+  "tarih": "2023-11-15",
+  "dosya_no": "2023/1874",
+  "karar_no": "2023/2011",
+  "dava_konusu": "Mirasçılıktan Çıkarmanın İptali",
+  "ilk_derece": "İSTANBUL 5. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "15/11/2023",
+  "daire": "23. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 7530
+ },
+ {
+  "id": "D22",
+  "no": 22,
+  "dava_turu": "Mirasın Reddinin Geçerliliği",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TMK md. 605"
+  ],
+  "ozet": "Davacı mirasçı, reddi miras talebini yasal süre geçtikten sonra yapmıştır. Mahkeme, süre içinde red beyanında bulunulmadığından mirasın kabul edilmiş sayılacağına hükmetmiştir. Davacının mirası reddettiği yönündeki talebi reddedilmiştir.",
+  "tarih": "2022-12-21",
+  "dosya_no": "2022/2450",
+  "karar_no": "2022/1875",
+  "dava_konusu": "Mirasın Reddinin Geçerliliğinin Tespiti",
+  "ilk_derece": "İSTANBUL 7. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "21/12/2022",
+  "daire": "2. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4576
+ },
+ {
+  "id": "D23",
+  "no": 23,
+  "dava_turu": "Ayıplı Araç Satışı",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 219",
+   "TBK md. 227"
+  ],
+  "ozet": "Davacı alıcı, satın aldığı ikinci el aracın motorunda satıştan önce var olan gizli bir ayıp bulunduğunu ileri sürmüştür. Bilirkişi raporu, ayıbın satış sırasında mevcut olduğunu ve alıcı tarafından fark edilemeyeceğini göstermiştir. Mahkeme, bedelden indirim hakkının kullanılmasına ve ayıp bedelinin ödenmesine karar vermiştir.",
+  "tarih": "2024-04-18",
+  "dosya_no": "2023/2418",
+  "karar_no": "2024/1352",
+  "dava_konusu": "Ayıplı Araç Satışından Kaynaklanan Bedel İndirimi ve Ayıp Bedelinin Tahsili İstemine İlişkin Alacak Davası",
+  "ilk_derece": "İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "18/04/2024",
+  "daire": "15. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 11130
+ },
+ {
+  "id": "D24",
+  "no": 24,
+  "dava_turu": "Ayıplı Mal Satışı",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TBK md. 223"
+  ],
+  "ozet": "Davacı alıcı, teslim aldığı makinedeki ayıbı fark ettiği halde satıcıya uzun süre ihbar etmemiştir. Mahkeme, ayıp ihbarının süresinde yapılmadığını ve alıcının ayıba rıza göstermiş sayıldığını belirtmiştir. Davanın reddine karar verilmiştir.",
+  "tarih": "2023-07-27",
+  "dosya_no": "2023/1846",
+  "karar_no": "2023/2157",
+  "dava_konusu": "Ayıplı Mal Satışından Kaynaklanan Bedel İadesi ve Tazminat",
+  "ilk_derece": "İSTANBUL ... ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "27/07/2023",
+  "daire": "12. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 6140
+ },
+ {
+  "id": "D25",
+  "no": 25,
+  "dava_turu": "Tüketici (Ayıplı Mal)",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "6502 md. 8",
+   "6502 md. 11"
+  ],
+  "ozet": "Davacı tüketici, satın aldığı beyaz eşyanın kısa sürede arızalandığını ve tamirle giderilemediğini ileri sürmüştür. Bilirkişi, arızanın üretim kaynaklı ayıp olduğunu tespit etmiştir. Mahkeme, ücretsiz onarım yerine malın bedel iadesi talebini yerinde bulmuştur.",
+  "tarih": "2025-09-04",
+  "dosya_no": "2025/1420",
+  "karar_no": "2025/1875",
+  "dava_konusu": "Ayıplı Mal Satışından Kaynaklanan Bedel İadesi Talebi",
+  "ilk_derece": "İSTANBUL 3. TÜKETİCİ MAHKEMESİ",
+  "karar_tarihi": "04/09/2025",
+  "daire": "27. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 7493
+ },
+ {
+  "id": "D26",
+  "no": 26,
+  "dava_turu": "Tüketici (Mesafeli Satış)",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "6502 md. 48"
+  ],
+  "ozet": "Davacı tüketici, internetten satın aldığı kişiye özel üretilmiş ürün için cayma hakkını kullanmak istemiştir. Mahkeme, kişiye özel hazırlanan ürünlerde cayma hakkının bulunmadığını belirtmiştir. Davanın reddine karar verilmiştir.",
+  "tarih": "2024-11-28",
+  "dosya_no": "2024/...",
+  "karar_no": "2024/...",
+  "dava_konusu": "Mesafeli Satış Sözleşmesinden Kaynaklanan Cayma Hakkına Dayalı Bedel İadesi Talebi",
+  "ilk_derece": "İSTANBUL 6. TÜKETİCİ MAHKEMESİ",
+  "karar_tarihi": "28/11/2024",
+  "daire": "3. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5203
+ },
+ {
+  "id": "D27",
+  "no": 27,
+  "dava_turu": "Eser Sözleşmesinden Alacak",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 470",
+   "TBK md. 112"
+  ],
+  "ozet": "Davacı yüklenici, tamamladığı tadilat işinin bedelinin ödenmediğini ileri sürmüştür. Keşif sonucunda işin sözleşmeye uygun yapıldığı ve ayıp bulunmadığı anlaşılmıştır. Mahkeme, bakiye eser bedelinin davalı iş sahibinden tahsiline karar vermiştir.",
+  "tarih": "2023-02-16",
+  "dosya_no": "2022/2150",
+  "karar_no": "2023/315",
+  "dava_konusu": "Eser Sözleşmesinden Kaynaklanan Bakiye İş Bedeli Alacağı",
+  "ilk_derece": "İSTANBUL 8. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "16/02/2023",
+  "daire": "15. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5292
+ },
+ {
+  "id": "D28",
+  "no": 28,
+  "dava_turu": "Kefalet Alacağı",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TBK md. 584"
+  ],
+  "ozet": "Davacı banka, kefil aleyhine takip yapmış, ancak kefaletin eşin yazılı rızası olmaksızın verildiği anlaşılmıştır. Mahkeme, kefalet sözleşmesinin geçerlilik şartının yerine getirilmediğini belirtmiştir. Davanın reddine karar verilmiştir.",
+  "tarih": "2022-10-13",
+  "dosya_no": "2022/2450",
+  "karar_no": "2022/1870",
+  "dava_konusu": "Kefalet Sözleşmesinden Kaynaklanan İtirazın İptali (Kefalet Alacağı)",
+  "ilk_derece": "İSTANBUL 6. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "13/10/2022",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5363
+ },
+ {
+  "id": "D29",
+  "no": 29,
+  "dava_turu": "Sebepsiz Zenginleşme",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 77"
+  ],
+  "ozet": "Davacı, hatalı olarak davalının hesabına gönderdiği parayı geri istemiştir. Banka kayıtları, havalenin bir borca dayanmadığını göstermiştir. Mahkeme, davalının hukuki sebep olmaksızın zenginleştiğini kabul etmiş ve parayı iade etmeye karar vermiştir.",
+  "tarih": "2025-05-14",
+  "dosya_no": "2025/...",
+  "karar_no": "2025/...",
+  "dava_konusu": "Sebepsiz Zenginleşmeden Kaynaklanan Alacak",
+  "ilk_derece": "... ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "14/05/2025",
+  "daire": "12. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 6274
+ },
+ {
+  "id": "D30",
+  "no": 30,
+  "dava_turu": "Cezai Şart İndirimi",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 179",
+   "TBK md. 182"
+  ],
+  "ozet": "Davalı yüklenici, sözleşmede kararlaştırılan cezai şartın aşırı yüksek olduğunu ileri sürmüştür. Mahkeme, sözleşmenin ihlal derecesini ve tarafların durumunu değerlendirerek cezai şartı fahiş bulmuştur. Cezai şart, hakkaniyete uygun bir tutara indirilmiştir.",
+  "tarih": "2024-01-17",
+  "dosya_no": "2023/4235",
+  "karar_no": "2024/2655",
+  "dava_konusu": "Cezai Şart İndirimi",
+  "ilk_derece": "İSTANBUL 3. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "17/01/2024",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 6463
+ },
+ {
+  "id": "D31",
+  "no": 31,
+  "dava_turu": "Trafik Kazası Maddi Tazminat",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "KTK md. 85",
+   "KTK md. 91"
+  ],
+  "ozet": "Davacı, davalı aracın kusurlu şekilde çarpması sonucu yaralanmış ve kalıcı iş gücü kaybı yaşamıştır. Bilirkişi raporu, davalı sürücünün tam kusurlu olduğunu ve maluliyet oranını belirlemiştir. Sigorta şirketi ve işleten, tazminattan sorumlu tutulmuştur.",
+  "tarih": "2024-09-12",
+  "dosya_no": "2024/1478",
+  "karar_no": "2024/2103",
+  "dava_konusu": "Trafik Kazasından Kaynaklanan Maddi Tazminat",
+  "ilk_derece": "İSTANBUL 4. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "12/09/2024",
+  "daire": "40. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 6927
+ },
+ {
+  "id": "D32",
+  "no": 32,
+  "dava_turu": "Manevi Tazminat",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TBK md. 56"
+  ],
+  "ozet": "Davacı, davalının sosyal medya paylaşımı nedeniyle manevi tazminat talep etmiştir. Paylaşımın kamuya yansıyan bir olay hakkında ifade özgürlüğü kapsamında kaldığı ve kişilik haklarına saldırı niteliği taşımadığı anlaşılmıştır. Davanın reddine karar verilmiştir.",
+  "tarih": "2025-10-30",
+  "dosya_no": "2025/3120",
+  "karar_no": "2025/2890",
+  "dava_konusu": "Sosyal Medya Paylaşımı Nedeniyle Manevi Tazminat",
+  "ilk_derece": "İSTANBUL ANADOLU 4. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "30/10/2025",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4992
+ },
+ {
+  "id": "D33",
+  "no": 33,
+  "dava_turu": "Haksız Fiilden Tazminat",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TBK md. 49",
+   "TBK md. 56"
+  ],
+  "ozet": "Davacı, komşusunun saldırısı sonucu yaralanmıştır. Tıbbi raporlar ve tanık beyanları, davalının haksız fiilini doğrulamıştır. Mahkeme, davacı lehine maddi ve manevi tazminata karar vermiştir.",
+  "tarih": "2023-10-05",
+  "dosya_no": "2023/1876",
+  "karar_no": "2023/2104",
+  "dava_konusu": "Haksız Fiilden Kaynaklanan Maddi ve Manevi Tazminat",
+  "ilk_derece": "ANKARA 12. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "05/10/2023",
+  "daire": "23. HUKUK DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 9705
+ },
+ {
+  "id": "D34",
+  "no": 34,
+  "dava_turu": "Tıbbi Malpraktis Tazminatı",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "TBK md. 49",
+   "TBK md. 112"
+  ],
+  "ozet": "Davacı hasta, ameliyat sonrası komplikasyon yaşadığını ve doktorun hatalı davrandığını ileri sürmüştür. Adli Tıp raporu, komplikasyonun tıbbi müdahalenin bilinen bir riski olduğunu ve tıbbi standartlara uyulduğunu ortaya koymuştur. Kusur bulunmadığından dava reddedilmiştir.",
+  "tarih": "2026-03-05",
+  "dosya_no": "2026/1876",
+  "karar_no": "2026/945",
+  "dava_konusu": "Tıbbi Malpraktisten Kaynaklanan Maddi ve Manevi Tazminat",
+  "ilk_derece": "İSTANBUL 12. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "05/03/2026",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5353
+ },
+ {
+  "id": "D35",
+  "no": 35,
+  "dava_turu": "İtirazın İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "İİK md. 67"
+  ],
+  "ozet": "Davacı alacaklı, başlattığı icra takibine borçlunun haksız itirazının iptalini istemiştir. Faturalar ve teslim belgeleri, borcun varlığını ve muaccel olduğunu göstermiştir. Mahkeme, itirazın iptaline ve takibin devamına karar vermiştir.",
+  "tarih": "2024-06-20",
+  "dosya_no": "2024/1450",
+  "karar_no": "2024/1988",
+  "dava_konusu": "İtirazın İptali",
+  "ilk_derece": "İSTANBUL 9. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "20/06/2024",
+  "daire": "54. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5693
+ },
+ {
+  "id": "D36",
+  "no": 36,
+  "dava_turu": "Menfi Tespit",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "İİK md. 72"
+  ],
+  "ozet": "Davacı borçlu, takibe konu borcun bulunmadığının tespitini istemiştir. Ancak sunulan makbuzların davaya konu borçla ilgisi olmadığı ve borcun doğduğu anlaşılmıştır. Menfi tespit davası reddedilmiştir.",
+  "tarih": "2023-04-27",
+  "dosya_no": "2023/1200",
+  "karar_no": "2023/1050",
+  "dava_konusu": "Menfi Tespit (İcra Takibinden Kaynaklanan)",
+  "ilk_derece": "İSTANBUL 5. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "27/04/2023",
+  "daire": "17. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4871
+ },
+ {
+  "id": "D37",
+  "no": 37,
+  "dava_turu": "İstihkak Davası",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "İİK md. 96"
+  ],
+  "ozet": "Davacı üçüncü kişi, hacze konu taşınır malın kendisine ait olduğunu iddia etmiştir. Satış sözleşmesi ve fatura, mülkiyetin davacıya geçtiğini göstermiştir. Mahkeme, haczin kaldırılmasına karar vermiştir.",
+  "tarih": "2022-08-10",
+  "dosya_no": "2022/1876",
+  "karar_no": "2022/1453",
+  "dava_konusu": "İstihkak Davası (Haczedilen Menkul Malın Haczinin Kaldırılması ve Malın İadesi)",
+  "ilk_derece": "İSTANBUL 12. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "10/08/2022",
+  "daire": "15. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 9634
+ },
+ {
+  "id": "D38",
+  "no": 38,
+  "dava_turu": "Tasarrufun İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "İİK md. 277",
+   "İİK md. 278"
+  ],
+  "ozet": "Davacı alacaklı, borçlunun alacaktan kurtulmak için taşınmazını yakınına bağışladığını ileri sürmüştür. Aciz vesikası ve tapu kayıtları, tasarrufun alacaklıları zarara uğratma amacıyla yapıldığını göstermiştir. Mahkeme, tasarrufun iptaline karar vermiştir.",
+  "tarih": "2025-02-06",
+  "dosya_no": "2025/1123",
+  "karar_no": "2025/789",
+  "dava_konusu": "Tasarrufun İptali (İİK m. 277, 278)",
+  "ilk_derece": "İSTANBUL 12. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "06/02/2025",
+  "daire": "17. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5738
+ },
+ {
+  "id": "D39",
+  "no": 39,
+  "dava_turu": "Haksız Rekabet",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TTK md. 54",
+   "TTK md. 56"
+  ],
+  "ozet": "Davacı şirket, rakibinin ürün ambalajını taklit ederek müşterileri yanılttığını ileri sürmüştür. Bilirkişi raporu, ambalajların karıştırılma ihtimali doğurduğunu belirlemiştir. Mahkeme, haksız rekabetin tespitine ve önlenmesine karar vermiştir.",
+  "tarih": "2024-07-11",
+  "dosya_no": "2024/1234",
+  "karar_no": "2024/1450",
+  "dava_konusu": "Haksız Rekabetin Tespiti ve Önlenmesi",
+  "ilk_derece": "İSTANBUL 3. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ",
+  "karar_tarihi": "11/07/2024",
+  "daire": "11. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 8478
+ },
+ {
+  "id": "D40",
+  "no": 40,
+  "dava_turu": "Genel Kurul Kararının İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "TTK md. 445"
+  ],
+  "ozet": "Davacı pay sahibi, anonim şirket genel kurulunda alınan kararın kanuna ve esas sözleşmeye aykırı olduğunu ileri sürmüştür. Toplantı çağrısı usulüne uygun yapılmamış ve gündem dışı karar alınmıştır. Mahkeme, kararın iptaline hükmetmiştir.",
+  "tarih": "2023-08-24",
+  "dosya_no": "2023/1450",
+  "karar_no": "2023/1280",
+  "dava_konusu": "Anonim Şirket Genel Kurul Kararının İptali",
+  "ilk_derece": "İSTANBUL 7. ASLİYE TİCARET MAHKEMESİ",
+  "karar_tarihi": "24/08/2023",
+  "daire": "11. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4163
+ },
+ {
+  "id": "D41",
+  "no": 41,
+  "dava_turu": "Marka Hakkına Tecavüz",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "SMK md. 29"
+  ],
+  "ozet": "Davacı marka sahibi, davalının benzer bir işareti aynı mal grubunda kullandığını ileri sürmüştür. Mahkeme, işaretler arasında karıştırılma ihtimali bulunduğunu kabul etmiştir. Tecavüzün tespitine, men'ine ve tazminata karar verilmiştir.",
+  "tarih": "2025-06-18",
+  "dosya_no": "2024/2145",
+  "karar_no": "2025/1432",
+  "dava_konusu": "Marka Hakkına Tecavüz (Tecavüzün Tespiti, Men'i ve Maddi Tazminat)",
+  "ilk_derece": "İSTANBUL 3. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ",
+  "karar_tarihi": "18/06/2025",
+  "daire": "16. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 9314
+ },
+ {
+  "id": "D42",
+  "no": 42,
+  "dava_turu": "Fikri Hak İhlali Tazminatı",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "FSEK md. 68"
+  ],
+  "ozet": "Davacı eser sahibi, fotoğrafının izinsiz kullanıldığını ileri sürmüştür. Ancak fotoğrafın davalıya bir lisans kapsamında devredildiği ve kullanımın izin sınırları içinde kaldığı anlaşılmıştır. Davanın reddine karar verilmiştir.",
+  "tarih": "2024-12-12",
+  "dosya_no": "2024/1234",
+  "karar_no": "2024/1876",
+  "dava_konusu": "Fikri Hak İhlali Nedeniyle Tazminat (FSEK m. 68)",
+  "ilk_derece": "İSTANBUL 3. FİKRİ VE SINAİ HAKLAR HUKUK MAHKEMESİ",
+  "karar_tarihi": "12/12/2024",
+  "daire": "44. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5908
+ },
+ {
+  "id": "D43",
+  "no": 43,
+  "dava_turu": "İdari İşlemin İptali (Yıkım Kararı)",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "İYUK md. 2",
+   "İmar K. md. 32"
+  ],
+  "ozet": "Davacı, yapısı için verilen yıkım kararının iptalini istemiştir. İdarenin yapının ruhsatsız olduğuna dair tespiti dosyadaki belgelerle çelişmiş ve işlem yeterli araştırmaya dayanmamıştır. Mahkeme, yıkım kararını iptal etmiştir.",
+  "tarih": "2024-03-27",
+  "dosya_no": "2024/...",
+  "karar_no": "2024/...",
+  "dava_konusu": "Yıkım Kararının İptali",
+  "ilk_derece": "ANKARA 11. İDARE MAHKEMESİ",
+  "karar_tarihi": "27/03/2024",
+  "daire": "6. İDARİ DAVA DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 4951
+ },
+ {
+  "id": "D44",
+  "no": 44,
+  "dava_turu": "Disiplin Cezasının İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "DMK md. 125"
+  ],
+  "ozet": "Davacı kamu görevlisi, savunma hakkı tanınmadan verilen kınama cezasının iptalini istemiştir. İdare, savunma isteme yazısını davacıya usulüne uygun tebliğ ettiğini ispatlayamamıştır. Mahkeme, disiplin cezasını iptal etmiştir.",
+  "tarih": "2023-01-19",
+  "dosya_no": "2022/1845",
+  "karar_no": "2023/215",
+  "dava_konusu": "Disiplin Cezasının İptali",
+  "ilk_derece": "ANKARA 5. İDARE MAHKEMESİ",
+  "karar_tarihi": "19/01/2023",
+  "daire": null,
+  "sehir": "ANKARA",
+  "uzunluk": 5119
+ },
+ {
+  "id": "D45",
+  "no": 45,
+  "dava_turu": "Kamulaştırma Bedelinin Tespiti",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "Kamulaştırma K. md. 10"
+  ],
+  "ozet": "Davacı idare, kamulaştırılacak taşınmazın bedelinin tespitini istemiştir. Bilirkişi, taşınmazın rayiç değerini emsal satışlar ve niteliğine göre belirlemiştir. Mahkeme, bedelin tespitine ve idare adına tescile karar vermiştir.",
+  "tarih": "2025-11-13",
+  "dosya_no": "2025/2874",
+  "karar_no": "2025/3016",
+  "dava_konusu": "Kamulaştırma Bedelinin Tespiti ve Taşınmazın İdare Adına Tescili (2942 sayılı Kamulaştırma Kanunu'nun 10. Maddesi)",
+  "ilk_derece": "İSTANBUL ANADOLU 5. ASLİYE HUKUK MAHKEMESİ",
+  "karar_tarihi": "13/11/2025",
+  "daire": "36. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 9661
+ },
+ {
+  "id": "D46",
+  "no": 46,
+  "dava_turu": "Vergi Usulsüzlük Cezasının İptali",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "VUK md. 353"
+  ],
+  "ozet": "Davacı mükellef, fatura düzenleme yükümlülüğüne uymadığı gerekçesiyle kesilen usulsüzlük cezasının iptalini istemiştir. Yapılan işlemin kapsamı ve fiili durum, cezaya konu eylemin yükümlülük kapsamına girmediğini göstermiştir. Mahkeme, cezayı kaldırmıştır.",
+  "tarih": "2024-02-29",
+  "dosya_no": "2024/1782",
+  "karar_no": "2024/1046",
+  "dava_konusu": "Vergi Usulsüzlük Cezasının İptali",
+  "ilk_derece": "... VERGİ MAHKEMESİ",
+  "karar_tarihi": "29/02/2024",
+  "daire": "3. VERGİ DAVA DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 8540
+ },
+ {
+  "id": "D47",
+  "no": 47,
+  "dava_turu": "Vergi Dava Süresi",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "İYUK md. 7"
+  ],
+  "ozet": "Davacı mükellef, tebliğ edilen vergi tarhiyatına karşı dava açma süresini geçirdikten sonra dava açmıştır. Mahkeme, dava açma süresinin kesin olduğunu ve süre aşımı nedeniyle esasa girilemeyeceğini belirtmiştir. Dava süreden reddedilmiştir.",
+  "tarih": "2022-05-18",
+  "dosya_no": "2022/1254",
+  "karar_no": "2022/987",
+  "dava_konusu": "Vergi Cezalı Tarhiyatın İptali",
+  "ilk_derece": "ANKARA 2. VERGİ MAHKEMESİ",
+  "karar_tarihi": "18/05/2022",
+  "daire": "3. VERGİ DAVA DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 5292
+ },
+ {
+  "id": "D48",
+  "no": 48,
+  "dava_turu": "İdari Para Cezasına İtiraz",
+  "karar_yonu": "RET",
+  "maddeler": [
+   "Kabahatler K. md. 27"
+  ],
+  "ozet": "Davacı, kendisine kesilen idari para cezasına karşı sulh ceza hâkimliğine başvurmuştur. İncelemede cezanın hukuka uygun düzenlendiği ve davacının eylemini kabul ettiği anlaşılmıştır. İtiraz reddedilmiştir.",
+  "tarih": "2025-08-14",
+  "dosya_no": "2025/1234",
+  "karar_no": "2025/987",
+  "dava_konusu": "İdari Para Cezasına İtiraz",
+  "ilk_derece": "ANKARA 5. SULH CEZA HÂKİMLİĞİ",
+  "karar_tarihi": "14/08/2025",
+  "daire": "20. CEZA DAİRESİ",
+  "sehir": "ANKARA",
+  "uzunluk": 4243
+ },
+ {
+  "id": "D49",
+  "no": 49,
+  "dava_turu": "Çalışma Kazası Tazminatı",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "5510 md. 13",
+   "TBK md. 417"
+  ],
+  "ozet": "Davacı çalışan, iş sırasında makinede el yaralanması yaşamıştır. Bilirkişi raporu, işverenin iş güvenliği önlemlerini almadığını ve kusurlu olduğunu ortaya koymuştur. Mahkeme, maddi ve manevi tazminata karar vermiştir.",
+  "tarih": "2023-06-08",
+  "dosya_no": "2023/1234",
+  "karar_no": "2023/5678",
+  "dava_konusu": "Çalışma Kazası Nedeniyle Maddi ve Manevi Tazminat",
+  "ilk_derece": "İSTANBUL 10. İŞ MAHKEMESİ",
+  "karar_tarihi": "08/06/2023",
+  "daire": "24. HUKUK DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 5327
+ },
+ {
+  "id": "D50",
+  "no": 50,
+  "dava_turu": "İnternet Erişim Engelleme",
+  "karar_yonu": "KABUL",
+  "maddeler": [
+   "5651 md. 9"
+  ],
+  "ozet": "Davacı, kişilik haklarını ihlal eden bir internet içeriğinin yayından kaldırılmasını istemiştir. Mahkeme, içeriğin kişilik haklarına saldırı niteliğinde olduğunu ve kamu yararı taşımadığını kabul etmiştir. İçeriğe erişimin engellenmesine karar verilmiştir.",
+  "tarih": "2025-12-04",
+  "dosya_no": "2025/12345",
+  "karar_no": "2025/9876",
+  "dava_konusu": "5651 Sayılı Kanun'un 9. Maddesi Uyarınca İnternet Erişim Engelleme",
+  "ilk_derece": "İSTANBUL 5. SULH CEZA HAKİMLİĞİ",
+  "karar_tarihi": "04/12/2025",
+  "daire": "19. CEZA DAİRESİ",
+  "sehir": "İSTANBUL",
+  "uzunluk": 4951
+ }
+]

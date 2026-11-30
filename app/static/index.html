@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MİZAN AI · Hukuk Kliniği</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23551F2B'/%3E%3Cpath d='M16 5v20m-5 1h10M5 10l11-2 11 2M8 10l-4 8h8zm16 0-4 8h8z' fill='none' stroke='%23F8EDDE' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baskervville:ital,wght@0,400;0,500;0,600;1,400&amp;family=Source+Sans+3:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/static/style.css?v=arsiv-2">
+<script defer src="https://unpkg.com/vis-network@9.1.9/standalone/umd/vis-network.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+<script defer src="/static/app.js?v=arsiv"></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true">
+<symbol id="terazi" viewBox="0 0 64 64"><g fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="7" r="2" fill="currentColor"/><path d="M32 10v39M12 17q20-8 40 0M12 17 4 36h16zm40 0-8 19h16zM4 36q8 13 16 0m24 0q8 13 16 0M24 50h16m-20 5h24"/></g></symbol>
+<symbol id="i-desk" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v2M3 12c5 3 13 3 18 0m-10 1v2h2v-2"/></symbol>
+<symbol id="i-instructor" viewBox="0 0 24 24"><path d="m2 9 10-5 10 5-10 5L2 9Zm4 2v5c4 3 8 3 12 0v-5m4-2v7"/></symbol>
+<symbol id="i-graph" viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="17" cy="5" r="2.4"/><circle cx="18" cy="19" r="2.4"/><path d="m7 11 8-5M7 13l9 5m1-11 1 10"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M3 4.5c4-1 6-.3 9 1.5 3-1.8 5-2.5 9-1.5V19c-4-1-6-.3-9 1.5-3-1.8-5-2.5-9-1.5zM12 6v14"/></symbol>
+<symbol id="i-library" viewBox="0 0 24 24"><path d="m3 8 9-5 9 5H3Zm1 13h16M6 10v7m4-7v7m4-7v7m4-7v7M3 18.5h18"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 11a7 7 0 0 1-7 7H8l-5 3 1.5-5A7 7 0 0 1 3 11V9a6 6 0 0 1 6-6h5a6 6 0 0 1 6 6v2Z"/><path d="M7.5 8.5h8M7.5 12h5"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-filters" viewBox="0 0 24 24"><path d="M3 7h8m4 0h6M3 17h3m4 0h11"/><circle cx="13" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h8l4 4v14H6zM14 3v5h4M9 12h6m-6 4h6"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7V5h6l2 2h10v12H3z"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="m3 10 18-7-7 18-2-9-9-2Zm9 2 9-9"/></symbol>
+<symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4-1 12-12-3-3L5 16zM14 7l3 3"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M8 6h12M8 12h12M8 18h12M3 6h1m-1 6h1m-1 6h1"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16m-8-8v16"/></symbol>
+<symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+<symbol id="i-fit" viewBox="0 0 24 24"><path d="M4 9V4h5m6 0h5v5m0 6v5h-5m-6 0H4v-5"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M9 5v14m6-14v14"/></symbol>
+<symbol id="i-reset" viewBox="0 0 24 24"><path d="M4 11a8 8 0 1 1 2 7M4 4v7h7"/></symbol>
+</svg>
+<header class="topbar">
+ <div class="brand"><span class="seal"><svg aria-hidden="true" viewBox="0 0 64 64"><use href="#terazi"/></svg></span><span class="brand-name">MİZAN</span><span class="brand-sub">Hukuk Kliniği</span></div>
+ <nav class="tabs" aria-label="Çalışma alanları"><button class="tab active" data-view="ana" aria-controls="view-ana"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-desk"/></svg>Avukat Masası</button><button class="tab" data-view="egitmen" aria-controls="view-egitmen"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-instructor"/></svg>Eğitmen Paneli<span class="pip" id="eg-pip" hidden></span></button><button class="tab" data-view="graf" aria-controls="view-graf"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-graph"/></svg>Bilgi Grafı</button></nav>
+ <div class="status"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg>Dava simülasyonu</div>
+</header>
+<main class="view active" id="view-ana">
+ <header class="page-head"><div><h1>Avukat Masası</h1></div><div class="title-meta"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-library"/></svg><div>İş hukuku <span aria-hidden="true">/</span> 4857 sayılı İş Kanunu</div></div></header>
+ <section class="pane chat" id="pane-chat"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-chat"/></svg><h2>Müvekkil Görüşmesi</h2></div><div class="head-right"><span class="progress-chip" id="olgu-chip" hidden>Kritik olgu <b id="olgu-say">0/0</b></span><span class="tag" id="vaka-tag">Oturum bekleniyor</span></div></header>
+ <div class="messages" id="messages" role="log" aria-label="Görüşme tutanağı"><div class="welcome">
+ <h3>Büronuza bir<br><em>müvekkil geliyor.</em></h3><p>Bir vaka seçin. Müvekkilinizi dinleyin ve davaya yön verecek olguları sorularınızla açığa çıkarın.</p></div></div>
+ <img class="court-plate" src="/static/adliye-gravuru.webp" width="1536" height="1024" fetchpriority="high" alt="">
+ <div class="vakabar"><h3 class="setup-title">Oturum ayarları</h3><label>Vaka dosyası<select id="vaka-dava" class="input"><option value="">Dosyalar yükleniyor…</option></select></label><label>Zorluk düzeyi<select id="vaka-zorluk" class="input"><option value="kolay">Kolay</option><option value="orta" selected>Orta</option><option value="zor">Zor</option></select></label>
+ <button class="btn primary" id="vaka-baslat">Görüşmeyi başlat</button><nav class="research-links" aria-label="Görüşme sırasında araştırma"><a href="#pane-dava">Emsal kararlara git ↓</a><a href="#pane-mevzuat">Mevzuata git ↓</a></nav></div>
+ <form class="composer" id="composer"><textarea id="chat-in" rows="1" placeholder="Müvekkile bir soru yazın…" aria-label="Müvekkile sorunuz" disabled></textarea><button class="btn primary" type="submit" id="gonder-btn" disabled><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-send"/></svg>Gönder</button>
+ <div class="compose-foot"><small>Enter ile gönder</small><button class="btn" type="button" id="cozum-btn" disabled><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pen"/></svg>Çözümü yaz</button></div></form>
+ </section>
+ <section class="pane" id="pane-dava">
+ <header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-library"/></svg><h2>Emsal Kararlar</h2></div></header>
+ <div class="pane-body"><form class="stack" id="dava-form"><div class="search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg><input class="input" id="dava-q" aria-label="Kararlarda ara…" placeholder="Kararlarda ara…" autocomplete="off"><button class="btn primary" id="dava-ara" type="submit">Ara</button></div>
+ <details class="filters"><summary><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-filters"/></svg>Arama filtreleri</summary><div class="stack">
+ <select class="input" id="f-tur" aria-label="Dava türü"><option value="">Tüm dava türleri</option></select>
+ <div class="row"><select class="input" id="f-yon" aria-label="Karar yönü"><option value="">Tüm kararlar</option></select><select class="input" id="f-sehir" aria-label="Şehir"><option value="">Tüm şehirler</option></select></div>
+ <div class="row"><select class="input" id="f-yil" aria-label="Yıl"><option value="">Tüm yıllar</option></select><input class="input" id="f-madde" placeholder="Madde no." aria-label="Madde numarası" autocomplete="off"></div></div></details></form>
+ <div class="section-label">Karar dizini <span class="list-meta" id="dava-meta" role="status"></span></div>
+ <div class="list" id="dava-list"></div><a class="back-to-session" href="#pane-chat">Görüşmeye dön ↑</a></div></section>
+ <section class="pane" id="pane-mevzuat"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg><h2>Mevzuat</h2></div><span class="tag">4857</span></header>
+ <div class="pane-body"><form class="stack" id="mev-form"><div class="search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg><input class="input" id="mev-q" aria-label="Kanun hükmü ara…" placeholder="Kanun hükmü ara…" autocomplete="off"><button class="btn primary" id="mev-ara" type="submit">Ara</button></div>
+ <div class="seg" id="mev-mod" role="group" aria-label="Arama yöntemi"><button type="button" class="on" data-v="graph"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-graph"/></svg>GraphRAG</button><button type="button" data-v="rag"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-list"/></svg>Düz RAG</button></div></form>
+ <div class="dayanak-bar" id="dayanak-bar" hidden></div>
+ <div class="graph-section"><h3 class="section-label">Madde bağlantıları</h3><div class="minigraph" id="mini-graph"><div class="graph-preview"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-graph"/></svg><p>Aramanıza giren maddeler ve aralarındaki atıflar burada görünür.</p></div></div></div>
+ <div class="mev-results"><h3 class="section-label">Madde dizini</h3></div><div class="list-meta" id="mev-meta" role="status"></div><div class="list" id="mev-list"></div>
+ <div class="mev-placeholder"><div class="empty">Kanun metninde bir kavram veya madde numarası arayın.</div></div>
+ <a class="back-to-session" href="#pane-chat">Görüşmeye dön ↑</a></div></section>
+</main>
+<main class="view" id="view-egitmen"><header class="page-head"><div><h1>Eğitmen Paneli</h1><p>Öğrencinin sorularını, araştırmalarını ve ortaya çıkardığı olguları izleyin.</p></div><div class="title-meta"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-lock"/></svg><div>Erişim<strong>Eğitmen görünümü</strong></div></div></header>
+ <section class="pane"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-folder"/></svg><h2>Vaka Dosyası</h2></div><span class="tag tag-red">Yalnız eğitmen</span></header><div class="pane-body" id="eg-sol"><div class="empty"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-folder"/></svg><strong>Vaka bekleniyor</strong>Görüşme başladığında müvekkil dosyası ve gerçek karar burada açılır.</div></div></section>
+ <section class="pane"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-instructor"/></svg><h2>Gözlem Raporu</h2></div><span class="tag" id="eg-sure">—</span></header><div class="pane-body" id="eg-orta"><div class="empty"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pen"/></svg><strong>Görüşme henüz başlamadı</strong>Kritik olgular, öğrencinin soruları ve müvekkilin beyanlarıyla eşleştirilir.</div></div></section>
+ <section class="pane"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-clock"/></svg><h2>Görüşme Akışı</h2></div></header><div class="pane-body" id="eg-sag"><div class="empty"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-clock"/></svg><strong>Akış bekleniyor</strong>Sorular ve araştırmalar oturum sürerken zaman sırasıyla görünür.</div></div></section>
+</main>
+<main class="view" id="view-graf"><header class="page-head"><div><h1>Bilgi Grafı</h1><p>Kanun maddeleri, hukuki konular ve emsal kararlar arasındaki bağlantıları keşfedin.</p></div><div class="title-meta"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-book"/></svg><div>Mevzuat<strong>4857 sayılı İş Kanunu</strong></div></div></header>
+ <aside class="pane graf-side"><header class="pane-head"><div class="head-title"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-filters"/></svg><h2>Graf filtreleri</h2></div></header><div class="pane-body">
+ <form id="g-form" class="g-search"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-search"/></svg><input class="input" id="g-ara" placeholder="M18, D3, fesih, yıllık izin…" aria-label="Grafta ara" autocomplete="off"></form>
+ <h3 class="lbl">Bölümler</h3><div class="g-starts" id="g-bolumler"></div><h3 class="lbl">Görünen türler</h3><div class="g-switches" id="g-turler"></div>
+ <details class="g-details"><summary>Bağlantı türleri</summary><div class="g-switches" id="g-kenarlar"></div></details>
+ <div class="g-help"><div><kbd>Tık</kbd> dallandır veya topla</div><div><kbd>Çift tık</kbd> metni aç</div><div><kbd>Sürükle</kbd> taşı · <kbd>Tekerlek</kbd> yakınlaş</div></div></div></aside>
+ <section class="graf-stage"><div class="graf-canvas" id="graf-canvas"></div><div class="g-top"><div class="g-title">Mevzuat ve emsal ağı</div><div class="g-stats"><span><b id="g-st-n">0</b> düğüm</span><span><b id="g-st-e">0</b> bağlantı</span><span><b id="g-st-a">0</b> açık dal</span></div></div>
+ <div class="g-card" id="g-detay" hidden></div><div class="g-legend" id="g-legend"></div><div class="g-tools"><button id="gt-in" title="Yakınlaş" aria-label="Yakınlaş"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-plus"/></svg></button><button id="gt-out" title="Uzaklaş" aria-label="Uzaklaş"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-minus"/></svg></button><button id="gt-fit" title="Tümünü sığdır" aria-label="Tümünü sığdır"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-fit"/></svg></button><button id="gt-fizik" class="on" title="Hareketi durdur veya başlat" aria-label="Hareketi durdur veya başlat"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-pause"/></svg></button><button id="gt-reset" title="Başlangıca dön" aria-label="Başlangıca dön"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><use href="#i-reset"/></svg></button></div></section>
+</main>
+<div class="drawer-shade" aria-hidden="true"></div><aside class="drawer" id="drawer" aria-label="Dosya ayrıntıları"><button class="x" id="drawer-x" aria-label="Paneli kapat">×</button><div id="drawer-body"></div></aside>
+<div class="toasts" id="toasts" role="status"></div>
+</body></html>

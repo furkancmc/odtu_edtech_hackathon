@@ -1,0 +1,102 @@
+| # | Tip | Dil | Sorgu | Altın maddeler |
+|---|---|---|---|---|
+| 001 | baseline | G | Haftada en fazla kaç saat çalıştırılabilirim? | 63 |
+| 002 | baseline | G | Bir yıllık kıdemi olan işçinin yıllık ücretli izni en az kaç gündür? | 53 |
+| 003 | baseline | G | Deneme süresi en fazla ne kadar olabilir? | 15 |
+| 004 | baseline | R | Üç yıldan fazla kıdemi olan işçi için bildirim süresi ne kadardır? | 17 |
+| 005 | baseline | G | Fazla mesai ücreti yüzde kaç zamlı ödenir? | 41 |
+| 006 | baseline | R | Fazla sürelerle çalışmada uygulanacak zam oranı nedir? | 41 |
+| 007 | baseline | R | İşçiye bir yılda en fazla kaç saat fazla çalışma yaptırılabilir? | 41 |
+| 008 | baseline | G | Doğum izni toplam kaç haftadır? | 74 |
+| 009 | baseline | G | Emzirme (süt) izni günde ne kadar verilir? | 74 |
+| 010 | baseline | R | Yedibuçuk saatten fazla süren günlük işlerde ara dinlenme süresi kaç dakikadır? | 68 |
+| 011 | baseline | G | Maaşımın ne kadarı haczedilebilir? | 35 |
+| 012 | baseline | R | Asgari ücret en geç hangi zaman aralığında belirlenir? | 39 |
+| 013 | baseline | R | 4857 sayılı Kanun'da 'gece' nasıl tanımlanmıştır? | 69 |
+| 014 | baseline | R | Özel sektörde elli veya daha fazla işçi çalıştıran işyerlerinde engelli çalıştırma oranı kaçtır? | 30 |
+| 015 | baseline | R | Kamu işyerlerinde engelli işçi çalıştırma oranı kaçtır? | 30 |
+| 016 | baseline | G | İş ararken ücretim kesilir mi, günde kaç saat izin hakkım var? | 27 |
+| 017 | baseline | G | Evlenirsem kaç gün ücretli izin alabilirim? | Ek-2 |
+| 018 | baseline | G | Eşim doğum yaparsa kaç gün iznim var? | Ek-2 |
+| 019 | baseline | R | Yer altı maden işlerinde çalışan işçilerin haftalık çalışma süresi kaç saattir? | 63 |
+| 020 | baseline | R | Onbeş yıl ve daha fazla kıdemi olan işçiye verilecek yıllık ücretli izin süresi en az kaç gündür? | 53 |
+| 021 | crossref | R | İşçi hangi hâllerde iş sözleşmesini haklı nedenle derhal feshedebilir? | 24 |
+| 022 | crossref | R | İşveren hangi hâllerde iş sözleşmesini haklı nedenle derhal feshedebilir? | 25 |
+| 023 | crossref | G | Haklı nedenle işten ayrılırsam bu hakkı ne zamana kadar kullanabilirim? | 26,24,25 |
+| 024 | crossref | G | Patronum beni haksız yere işten çıkardı, nereye ve ne kadar sürede başvurmalıyım? | 20,18 |
+| 025 | crossref | G | Mahkeme feshin geçersizliğine karar verirse işveren ne yapmak zorunda, işe almazsa ne öder? | 21 |
+| 026 | crossref | G | Patronum mesai saatlerimi ya da görev yerimi değiştirmek istiyor; benim onayım gerekir mi? | 22 |
+| 027 | crossref | R | İşyeri devredildiğinde devreden işverenin borçlardan sorumluluğu ne kadar süre devam eder? | 6 |
+| 028 | crossref | G | İşten ayrılıyorum; kullanmadığım yıllık izinlerimin parasını alabilir miyim? | 59,17,27 |
+| 029 | crossref | G | Deneme süresindeyim; işveren beni tazminatsız işten çıkarabilir mi? | 15 |
+| 030 | crossref | R | Kıdem tazminatı ve yıllık izin ücretinin zamanaşımı süresi ne kadardır? | Ek-3 |
+| 031 | crossref | G | İhbar süresini beklemeden başka bir şirkete geçersem yeni işverenim de mi sorumlu olur? | 23,17 |
+| 032 | crossref | R | Kamu kurumunda 4734 sayılı Kanun kapsamında alt işveren yanında çalışan işçinin kıdem tazminatını kim öder? | 112 |
+| 033 | crossref | G | İhbar süresine uyulmazsa ne kadar tazminat ödenir? | 17 |
+| 034 | crossref | R | Telafi çalışması hangi hâllerde ve hangi süre içinde yaptırılabilir? | 64,63 |
+| 035 | crossref | G | Maaş bordromu vermek zorunda mı; bordroda neler yazmalı? | 37,102 |
+| 036 | multihop | G | Sadece sendikaya üye olduğum için işten çıkarılırsam ne yapabilirim? | 18,20,21 |
+| 037 | multihop | G | Maaşım yirmi gündür ödenmiyor; çalışmayı reddedebilir miyim, işten ayrılma hakkım doğar mı? | 34,24 |
+| 038 | multihop | G | Hamileyim; gece vardiyasında çalıştırılabilir miyim? | 74,69,73 |
+| 039 | multihop | G | Yarı zamanlı çalışıyorum; tam zamanlı çalışanlarla aynı haklara sahip miyim, ücretim nasıl hesaplanır? | 13,5 |
+| 040 | multihop | R | Alt işveren işçisinin asıl işverene karşı sorumluluk ilişkisi nasıl kurulur? | 2 |
+| 041 | multihop | G | Şirket satıldı; kıdemim sıfırlanır mı, yoksa ilk işe giriş tarihim mi esas alınır? | 6 |
+| 042 | multihop | R | Belirli süreli iş sözleşmesi esaslı neden olmaksızın zincirleme yapılırsa hukuki sonucu nedir? | 11 |
+| 043 | multihop | R | Yıllık izin hakkının hesabında doğum izni ve hastalık süreleri çalışılmış sayılır mı? | 55,74 |
+| 044 | multihop | G | Fazla mesai yaptım; zamlı ücret yerine izin kullanabilir miyim, kaç saat alırım? | 41 |
+| 045 | multihop | G | Manevra için silah altına alınıyorum; iş sözleşmem ne olur, yıllık iznime etkisi var mı? | 31,55 |
+| 046 | multihop | G | On beş yaşından küçük bir çocuğu çalıştırırsam cezası ne? | 71,104 |
+| 047 | multihop | G | Personel dosyası tutmayan işverene ne ceza var? | 75,104 |
+| 048 | multihop | R | Gece çalışmasında yedibuçuk saati aşan çalıştırmanın sınırı ve yaptırımı nedir? | 69,104,63 |
+| 049 | multihop | G | İşe iade davasını kazandım ama işveren beni işe başlatmadı; hangi alacaklarım ödenir? | 21 |
+| 050 | multihop | G | Şirket elli kişiyi birden çıkaracak; bize önceden haber vermek zorunda mı, vermezse ne olur? | 29,100 |
+| 051 | multihop | G | Doğum iznim bitti; çocuğum ilkokula başlayana kadar yarı zamanlı çalışma isteyebilir miyim? | 13,74 |
+| 052 | multihop | R | Doğum sonrası ücretsiz izin kullanan işçinin yıllık izin hakkı nasıl etkilenir? | 74,55 |
+| 053 | multihop | G | Hastalığım yüzünden işe gelemiyorum; patronum beni ne zaman ve nasıl çıkarabilir? | 25,26,17 |
+| 054 | multihop | G | Evden çalışacağım; sözleşmemde neler yazmak zorunda? | 14 |
+| 055 | multihop | R | Yer altı maden işlerinde çalışan işçiye fazla çalışma yaptırılabilir mi; yaptırılırsa ücreti nasıl ödenir? | 41,63,42 |
+| 056 | entity | G | Şirkette müdür işveren adına imza atıyor; o da işveren gibi sorumlu mu? | 2,98,102 |
+| 057 | entity | G | Taşeron firmada çalışıyorum ama iş aslında ana firmada; muvazaa çıkarsa kadrom nerede olur? | 2,98 |
+| 058 | entity | R | İşyeri kavramına neler dahildir; işyerine bağlı yerler ve eklentiler sayılır mı? | 2 |
+| 059 | entity | G | Yarı zamanlı çalışıyorum; hakkım hesaplanırken kiminle kıyaslanacağım? | 13 |
+| 060 | entity | R | Takım sözleşmesinde takım kılavuzunun hukuki rolü nedir? | 16 |
+| 061 | entity | G | İş bulmak için özel istihdam bürosuna gittim; bunlar yasal olarak ne yapabilir? | 7,90,106 |
+| 062 | entity | G | İşyerine iş müfettişi geldi; nereye kadar bakabilir, beni sorgulayabilir mi? | 91,92,93,96 |
+| 063 | entity | R | Asgari Ücret Tespit Komisyonu nasıl çalışır, kararları bağlayıcı mıdır? | 39 |
+| 064 | entity | R | Üçlü Danışma Kurulu kimlerden oluşur ve işlevi nedir? | 114 |
+| 065 | entity | R | Korumalı işyerinde çalışan engellilerin ücret desteği nasıl işler? | Ek-1 |
+| 066 | entity | G | Beni başka bir şirkete geçici olarak gönderebilirler mi; en fazla ne kadar süreyle? | 7 |
+| 067 | entity | R | Kanun işveren vekillerine hangi hâllerde ayrıca idari para cezası öngörmüştür? | 98,99,100,101,102,103,104,107 |
+| 068 | entity | R | Türkiye İş Kurumunun kanunda tanımlanan görevleri nerelerde karşımıza çıkar? | 7,29,30,90 |
+| 069 | entity | R | Yüzde usulü çalışan işçilerin gelirleri nasıl korunuyor, denetimi nasıl yapılır? | 51,52,47,102 |
+| 070 | entity | G | Apartman kapıcısıyım; hangi kurallara tabiyim? | 110 |
+| 071 | aggregation | R | Kanunda yer alan tüm idari para cezası maddeleri hangileridir? | 98,99,100,101,102,103,104,106,107,108 |
+| 072 | aggregation | R | 6331 sayılı Kanunla 4857 sayılı Kanunda yürürlükten kaldırılan maddeler hangileridir? | 77,78,79,80,81,83,84,85,86,87,88,89,95,105,Geç-2 |
+| 073 | aggregation | G | Otuz günden kısa süren bir işte çalışıyorum; kanunun hangi hakları bana uygulanmaz? | 10 |
+| 074 | aggregation | R | Kanunun hangi maddeleri kadın işçilerin analık hâline ilişkin 74. maddeye atıf yapar? | 7,13,18,25,55,104 |
+| 075 | aggregation | R | 4857 sayılı Kanun hangi konularda yönetmelik çıkarılmasını öngörmüştür? | 3,13,14,30,32,38,39,41,51,60,63,69,70,71,73,75,76,92,104,107,110,111,112,114,119 |
+| 076 | aggregation | G | İşe iade davası süreci kanunun hangi maddelerinde düzenlenmiş? | 18,19,20,21 |
+| 077 | aggregation | R | Yıllık ücretli izne ilişkin tüm maddeler hangileridir? | 53,54,55,56,57,58,59,60,61,103 |
+| 078 | aggregation | G | İşten çıkarma kuralları kanunda hangi maddelerde toplanmış? | 17,18,19,20,21,22,24,25,26,29 |
+| 079 | aggregation | R | Hangi maddelerde işçi ücretinden yapılabilecek kesintiler düzenlenmiştir? | 35,36,37,38,62 |
+| 080 | aggregation | R | 4857 sayılı Kanun'da hangi hâllerde işveren 'birlikte sorumlu' olur? | 2,6,7,23 |
+| 081 | structural | R | Ücret hükümleri kanunun kaçıncı bölümünde ve hangi maddeler arasında yer alır? | 32,62 |
+| 082 | structural | G | İş sağlığı ve güvenliği kuralları kanunun neresinde; hangi maddelerde? | 77,89 |
+| 083 | structural | R | İdari ceza hükümleri kanunun kaçıncı bölümünde ve hangi maddelerde düzenlenmiş? | 98,108 |
+| 084 | structural | R | 4857 sayılı Kanun'un Birinci Bölümü hangi maddeleri kapsar ve başlığı nedir? | 1,7 |
+| 085 | structural | R | İşçinin haklı nedenle derhal fesih hakkını düzenleyen 24. madde hangi bölüme aittir? | 8,31 |
+| 086 | structural | R | İşin düzenlenmesine ilişkin bölüm hangi maddeleri kapsar, hangi başlık altında düzenlenmiştir? | 63,76 |
+| 087 | structural | R | Kanunun son bölümü hangi maddeden başlar ve hangi konuları düzenler? | 109,122 |
+| 088 | structural | R | 'İş ve İşçi Bulma' konusu kanunda ayrı bir bölüm olarak mı düzenlenmiş, hangi bölüm ve başlık altında? | 90 |
+| 089 | comparison | G | Fazla mesai ile 'fazla sürelerle çalışma' arasında ne fark var; hangisi daha az zamlıdır? | 41 |
+| 090 | comparison | R | Belirli süreli ve belirsiz süreli iş sözleşmesi arasındaki temel farklar nelerdir? | 11,12,17 |
+| 091 | comparison | R | İşçinin ve işverenin derhal fesih sebepleri birbirinden nasıl farklılaşır? | 24,25 |
+| 092 | comparison | R | Sürekli iş ile süreksiz iş ayrımı nedir ve hukuki sonucu ne olur? | 10 |
+| 093 | comparison | R | Kısmî süreli ve tam süreli iş sözleşmesi arasındaki fark ile eşit işlem yükümlülüğü nasıl uygulanır? | 13,5 |
+| 094 | comparison | G | Gerektiğinde çağırıyorlar, bazen de evden çalışıyorum; bu ikisi aynı sözleşme türü mü? | 14,13 |
+| 095 | comparison | R | Ücret kesme cezası ile ücretin haczedilmesi arasındaki fark nedir? | 38,35 |
+| 096 | distractor | G | Kıdem tazminatım kaç günlük ücret üzerinden hesaplanıyor? | — |
+| 097 | distractor | G | İşyerinde psikolojik taciz (mobbing) görürsem kanun ne diyor? | — |
+| 098 | distractor | R | İşveren iş kazasını kaç gün içinde yetkili makama bildirmek zorundadır? | — |
+| 099 | distractor | G | İşsizlik sigortası primi yüzde kaç; kanunda nerede yazıyor? | — |
+| 100 | distractor | G | Maaşımı ödemeyen patrona hapis cezası verilir mi? | 102 |

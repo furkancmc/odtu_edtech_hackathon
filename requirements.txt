@@ -1,0 +1,11 @@
+numpy
+networkx
+python-dotenv
+fastapi
+uvicorn
+pydantic
+openai
+google-genai
+pymupdf
+torch
+FlagEmbedding
